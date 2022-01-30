@@ -5,6 +5,7 @@
 - [docker-compose](https://docs.docker.com/compose/install/)
 - [docker-vscode-extension](https://code.visualstudio.com/docs/containers/overview) (optional)
 
+## How to start:
 ### Step 1: Set environment variables
 ```
 # Database
